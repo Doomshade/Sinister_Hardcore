@@ -1,0 +1,31 @@
+name: Hardcore
+version: 1.0
+main: cz.sinister.hardcore.HardcorePlugin
+author: Doomshade <https://github.com/Doomshade>
+depend: [ ]
+description: Best plugin EU!
+api-version: 1.9.2-R0.1-SNAPSHOT
+
+commands:
+  sinihc:
+    description: Main Sinister Hardcore Command
+    usage: /<command>
+    permission: sinihc.admin
+permissions:
+  sinihc.enabled:
+    description: Marks a character as Hardcore.
+    default: false
+  sinihc.pvp:
+    description: If a player joins an arena (1v1, 2v2, ...) they should be given this permission. This effectively unmarks them as Hardcore
+    default: false
+  sinihc.permanently-disabled:
+    description: Disables Hardcore for a character. This overrides the sinihc.enabled permission.
+    default: false
+  sinihc.admin:
+    description: Required permission to run the main command
+    default: op
+  sinihc.*:
+    description: All possible permissions
+    default: op
+    children:
+      siniwinter.admin: true

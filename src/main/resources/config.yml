@@ -1,0 +1,12 @@
+death-message:
+  enabled: true
+  death-by-mob-message: 'Hráč {0} zemřel na levelu {1}. Zabilo ho monstrum {2}.'
+  death-by-player-message: 'Hráč {0} zemřel na levelu {1}. Zabil ho hráč {2}.'
+  death-by-fall-damage-message: 'Hráč {0} zemřel na levelu {1}. Spadl moc tvrdě.'
+  death-by-environment-message: 'Hráč {0} zemřel na levelu {1}. Zabilo ho: {2}.'
+
+# Only works if SkillAPI is present
+max-level-message:
+  enabled: true
+  max-level: 35
+  message: 'Hardcore postava {0} dosáhla maximálního levelu ({1}). Gratulujeme!'
